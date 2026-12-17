@@ -1,16 +1,22 @@
-## Hi there 👋
+# Bonjour, je suis Samuel Noé KILAMA 👋
 
-<!--
-**noekilama-sketch/noekilama-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en informatique à Yaoundé, Cameroun. Je crée des **sites web simples, rapides et professionnels** pour les commerces, restaurants, salons, écoles et petites entreprises.
 
-Here are some ideas to get you started:
+## Ce que je peux faire pour vous
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Un site vitrine avec vos produits, vos prix et vos horaires
+- Un bouton WhatsApp pour que vos clients vous contactent en un clic
+- Votre localisation et vos photos mises en valeur
+- Un site qui s'affiche bien sur téléphone
+
+## Mes outils
+
+HTML · CSS · JavaScript · Python · Git · VS Code
+
+## En ce moment
+
+Je construis mon portfolio : mes premiers sites seront publiés ici très bientôt.
+
+## Me contacter
+
+📱 WhatsApp : [+237 655 77 14 82](https://wa.me/237655771482)
